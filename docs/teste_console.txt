@@ -1,0 +1,439 @@
+João Pedro Vidal de Campos - Projeto de Bloco: Desenvolvimento Back-End [26E4_5] - TP2
+CampusLab - teste pelo console
+Java 21 | execução em uma pasta sem campuslab.dat anterior
+
+Primeira execução - entradas usadas, uma por linha:
+A001
+abc
+2
+NB-001
+2
+PJ-001
+2
+CM-001
+3
+3
+0
+A002
+2
+CM-001
+0
+A003
+2
+CM-001
+0
+F001
+2
+2
+1
+3
+2
+5
+PJ-001
+6
+PJ-001
+0
+A001
+4
+0
+0
+
+Saída do programa:
+
+=== CAMPUSLAB ===
+Digite a matricula (0 para sair): Bem-vindo, Joao Pedro (A001) - Solicitante (Aluno)
+
+=== MENU DO SOLICITANTE ===
+1 - Consultar equipamentos
+2 - Solicitar emprestimo
+3 - Cancelar solicitacao
+4 - Meus emprestimos
+0 - Voltar
+Escolha uma opcao: Digite um numero valido!
+Escolha uma opcao: 
+EQUIPAMENTOS:
+NB-001 - Notebook Dell | Notebook | i5, 16 GB | DISPONIVEL
+NB-002 - Notebook Dell | Notebook | i5, 16 GB | EMPRESTADO
+PJ-001 - Projetor Epson | Projetor | HDMI | DISPONIVEL
+CM-001 - Camera Canon | Camera | Lente 18-45 mm | DISPONIVEL
+MC-001 - Microfone Rode | Microfone | Sem fio | DISPONIVEL
+Patrimonio do equipamento: Solicitacao 2 registrada! Aguardando analise.
+
+=== MENU DO SOLICITANTE ===
+1 - Consultar equipamentos
+2 - Solicitar emprestimo
+3 - Cancelar solicitacao
+4 - Meus emprestimos
+0 - Voltar
+Escolha uma opcao: 
+EQUIPAMENTOS:
+NB-001 - Notebook Dell | Notebook | i5, 16 GB | RESERVADO
+NB-002 - Notebook Dell | Notebook | i5, 16 GB | EMPRESTADO
+PJ-001 - Projetor Epson | Projetor | HDMI | DISPONIVEL
+CM-001 - Camera Canon | Camera | Lente 18-45 mm | DISPONIVEL
+MC-001 - Microfone Rode | Microfone | Sem fio | DISPONIVEL
+Patrimonio do equipamento: Solicitacao 3 registrada! Aguardando analise.
+
+=== MENU DO SOLICITANTE ===
+1 - Consultar equipamentos
+2 - Solicitar emprestimo
+3 - Cancelar solicitacao
+4 - Meus emprestimos
+0 - Voltar
+Escolha uma opcao: 
+EQUIPAMENTOS:
+NB-001 - Notebook Dell | Notebook | i5, 16 GB | RESERVADO
+NB-002 - Notebook Dell | Notebook | i5, 16 GB | EMPRESTADO
+PJ-001 - Projetor Epson | Projetor | HDMI | RESERVADO
+CM-001 - Camera Canon | Camera | Lente 18-45 mm | DISPONIVEL
+MC-001 - Microfone Rode | Microfone | Sem fio | DISPONIVEL
+Patrimonio do equipamento: Limite de dois emprestimos atingido!
+
+=== MENU DO SOLICITANTE ===
+1 - Consultar equipamentos
+2 - Solicitar emprestimo
+3 - Cancelar solicitacao
+4 - Meus emprestimos
+0 - Voltar
+Escolha uma opcao: 2 - Notebook Dell (NB-001) | Joao Pedro | AGUARDANDO_ANALISE | Pedido: 2026-12-17
+3 - Projetor Epson (PJ-001) | Joao Pedro | AGUARDANDO_ANALISE | Pedido: 2026-12-17
+Numero da solicitacao: Solicitacao cancelada!
+
+=== MENU DO SOLICITANTE ===
+1 - Consultar equipamentos
+2 - Solicitar emprestimo
+3 - Cancelar solicitacao
+4 - Meus emprestimos
+0 - Voltar
+Escolha uma opcao: 
+=== CAMPUSLAB ===
+Digite a matricula (0 para sair): Bem-vindo, Ana Souza (A002) - Solicitante (Aluno)
+
+=== MENU DO SOLICITANTE ===
+1 - Consultar equipamentos
+2 - Solicitar emprestimo
+3 - Cancelar solicitacao
+4 - Meus emprestimos
+0 - Voltar
+Escolha uma opcao: 
+EQUIPAMENTOS:
+NB-001 - Notebook Dell | Notebook | i5, 16 GB | RESERVADO
+NB-002 - Notebook Dell | Notebook | i5, 16 GB | EMPRESTADO
+PJ-001 - Projetor Epson | Projetor | HDMI | DISPONIVEL
+CM-001 - Camera Canon | Camera | Lente 18-45 mm | DISPONIVEL
+MC-001 - Microfone Rode | Microfone | Sem fio | DISPONIVEL
+Patrimonio do equipamento: Voce possui emprestimos atrasados!
+
+=== MENU DO SOLICITANTE ===
+1 - Consultar equipamentos
+2 - Solicitar emprestimo
+3 - Cancelar solicitacao
+4 - Meus emprestimos
+0 - Voltar
+Escolha uma opcao: 
+=== CAMPUSLAB ===
+Digite a matricula (0 para sair): Bem-vindo, Pedro Alves (A003) - Solicitante (Aluno)
+
+=== MENU DO SOLICITANTE ===
+1 - Consultar equipamentos
+2 - Solicitar emprestimo
+3 - Cancelar solicitacao
+4 - Meus emprestimos
+0 - Voltar
+Escolha uma opcao: 
+EQUIPAMENTOS:
+NB-001 - Notebook Dell | Notebook | i5, 16 GB | RESERVADO
+NB-002 - Notebook Dell | Notebook | i5, 16 GB | EMPRESTADO
+PJ-001 - Projetor Epson | Projetor | HDMI | DISPONIVEL
+CM-001 - Camera Canon | Camera | Lente 18-45 mm | DISPONIVEL
+MC-001 - Microfone Rode | Microfone | Sem fio | DISPONIVEL
+Patrimonio do equipamento: Usuario inativo!
+
+=== MENU DO SOLICITANTE ===
+1 - Consultar equipamentos
+2 - Solicitar emprestimo
+3 - Cancelar solicitacao
+4 - Meus emprestimos
+0 - Voltar
+Escolha uma opcao: 
+=== CAMPUSLAB ===
+Digite a matricula (0 para sair): Bem-vindo, Marta Ribeiro (F001) - Responsavel pelo laboratorio
+
+=== MENU DO RESPONSAVEL ===
+1 - Consultar equipamentos
+2 - Analisar solicitacoes
+3 - Registrar devolucao
+4 - Cadastrar equipamento
+5 - Enviar para manutencao
+6 - Retornar da manutencao
+7 - Ver todas as movimentacoes
+0 - Voltar
+Escolha uma opcao: 2 - Notebook Dell (NB-001) | Joao Pedro | AGUARDANDO_ANALISE | Pedido: 2026-12-17
+Numero da solicitacao: 1 - Autorizar e registrar retirada
+2 - Rejeitar
+Escolha uma opcao: Retirada registrada! Prazo de 7 dias.
+
+=== MENU DO RESPONSAVEL ===
+1 - Consultar equipamentos
+2 - Analisar solicitacoes
+3 - Registrar devolucao
+4 - Cadastrar equipamento
+5 - Enviar para manutencao
+6 - Retornar da manutencao
+7 - Ver todas as movimentacoes
+0 - Voltar
+Escolha uma opcao: 1 - Notebook Dell (NB-002) | Ana Souza | ATIVO | Pedido: 2026-12-07 (ATRASADO) | Retirada: 2026-12-07 | Prazo: 2026-12-14
+2 - Notebook Dell (NB-001) | Joao Pedro | ATIVO | Pedido: 2026-12-17 | Retirada: 2026-12-17 | Prazo: 2026-12-24
+Numero do emprestimo: Devolucao registrada!
+
+=== MENU DO RESPONSAVEL ===
+1 - Consultar equipamentos
+2 - Analisar solicitacoes
+3 - Registrar devolucao
+4 - Cadastrar equipamento
+5 - Enviar para manutencao
+6 - Retornar da manutencao
+7 - Ver todas as movimentacoes
+0 - Voltar
+Escolha uma opcao: Patrimonio: Equipamento em manutencao!
+
+=== MENU DO RESPONSAVEL ===
+1 - Consultar equipamentos
+2 - Analisar solicitacoes
+3 - Registrar devolucao
+4 - Cadastrar equipamento
+5 - Enviar para manutencao
+6 - Retornar da manutencao
+7 - Ver todas as movimentacoes
+0 - Voltar
+Escolha uma opcao: Patrimonio: Equipamento disponivel!
+
+=== MENU DO RESPONSAVEL ===
+1 - Consultar equipamentos
+2 - Analisar solicitacoes
+3 - Registrar devolucao
+4 - Cadastrar equipamento
+5 - Enviar para manutencao
+6 - Retornar da manutencao
+7 - Ver todas as movimentacoes
+0 - Voltar
+Escolha uma opcao: 
+=== CAMPUSLAB ===
+Digite a matricula (0 para sair): Bem-vindo, Joao Pedro (A001) - Solicitante (Aluno)
+
+=== MENU DO SOLICITANTE ===
+1 - Consultar equipamentos
+2 - Solicitar emprestimo
+3 - Cancelar solicitacao
+4 - Meus emprestimos
+0 - Voltar
+Escolha uma opcao: 2 - Notebook Dell (NB-001) | Joao Pedro | FINALIZADO | Pedido: 2026-12-17 | Retirada: 2026-12-17 | Prazo: 2026-12-24 | Devolucao: 2026-12-17
+3 - Projetor Epson (PJ-001) | Joao Pedro | CANCELADO | Pedido: 2026-12-17
+
+=== MENU DO SOLICITANTE ===
+1 - Consultar equipamentos
+2 - Solicitar emprestimo
+3 - Cancelar solicitacao
+4 - Meus emprestimos
+0 - Voltar
+Escolha uma opcao: 
+=== CAMPUSLAB ===
+Digite a matricula (0 para sair): Encerrando o CampusLab...
+
+Segunda execução - entradas usadas: A001, 4, 0, 0
+
+Saída do programa:
+
+=== CAMPUSLAB ===
+Digite a matricula (0 para sair): Bem-vindo, Joao Pedro (A001) - Solicitante (Aluno)
+
+=== MENU DO SOLICITANTE ===
+1 - Consultar equipamentos
+2 - Solicitar emprestimo
+3 - Cancelar solicitacao
+4 - Meus emprestimos
+0 - Voltar
+Escolha uma opcao: 2 - Notebook Dell (NB-001) | Joao Pedro | FINALIZADO | Pedido: 2026-12-17 | Retirada: 2026-12-17 | Prazo: 2026-12-24 | Devolucao: 2026-12-17
+3 - Projetor Epson (PJ-001) | Joao Pedro | CANCELADO | Pedido: 2026-12-17
+
+=== MENU DO SOLICITANTE ===
+1 - Consultar equipamentos
+2 - Solicitar emprestimo
+3 - Cancelar solicitacao
+4 - Meus emprestimos
+0 - Voltar
+Escolha uma opcao: 
+=== CAMPUSLAB ===
+Digite a matricula (0 para sair): Encerrando o CampusLab...
+
+Terceira execução - entradas usadas: A001, 1, 0, 0
+
+Saída do programa:
+
+=== CAMPUSLAB ===
+Digite a matricula (0 para sair): Bem-vindo, Joao Pedro (A001) - Solicitante (Aluno)
+
+=== MENU DO SOLICITANTE ===
+1 - Consultar equipamentos
+2 - Solicitar emprestimo
+3 - Cancelar solicitacao
+4 - Meus emprestimos
+0 - Voltar
+Escolha uma opcao: 
+EQUIPAMENTOS:
+NB-001 - Notebook Dell | Notebook | i5, 16 GB | DISPONIVEL
+NB-002 - Notebook Dell | Notebook | i5, 16 GB | EMPRESTADO
+PJ-001 - Projetor Epson | Projetor | HDMI | DISPONIVEL
+CM-001 - Camera Canon | Camera | Lente 18-45 mm | DISPONIVEL
+MC-001 - Microfone Rode | Microfone | Sem fio | DISPONIVEL
+
+=== MENU DO SOLICITANTE ===
+1 - Consultar equipamentos
+2 - Solicitar emprestimo
+3 - Cancelar solicitacao
+4 - Meus emprestimos
+0 - Voltar
+Escolha uma opcao: 
+=== CAMPUSLAB ===
+Digite a matricula (0 para sair): Encerrando o CampusLab...
+
+
+=== Teste adicional do UC03 (execução com dados iniciais, sem arquivo de dados anterior) ===
+Entrada:
+A001
+2
+NB-001
+2
+PJ-001
+0
+F001
+2
+999
+1
+2
+2
+1
+2
+2
+2
+2
+3
+2
+0
+0
+
+Saída do console:
+
+=== CAMPUSLAB ===
+Digite a matricula (0 para sair): Bem-vindo, Joao Pedro (A001) - Solicitante (Aluno)
+
+=== MENU DO SOLICITANTE ===
+1 - Consultar equipamentos
+2 - Solicitar emprestimo
+3 - Cancelar solicitacao
+4 - Meus emprestimos
+0 - Voltar
+Escolha uma opcao: 
+EQUIPAMENTOS:
+NB-001 - Notebook Dell | Notebook | i5, 16 GB | DISPONIVEL
+NB-002 - Notebook Dell | Notebook | i5, 16 GB | EMPRESTADO
+PJ-001 - Projetor Epson | Projetor | HDMI | DISPONIVEL
+CM-001 - Camera Canon | Camera | Lente 18-45 mm | DISPONIVEL
+MC-001 - Microfone Rode | Microfone | Sem fio | DISPONIVEL
+Patrimonio do equipamento: Solicitacao 2 registrada! Aguardando analise.
+
+=== MENU DO SOLICITANTE ===
+1 - Consultar equipamentos
+2 - Solicitar emprestimo
+3 - Cancelar solicitacao
+4 - Meus emprestimos
+0 - Voltar
+Escolha uma opcao: 
+EQUIPAMENTOS:
+NB-001 - Notebook Dell | Notebook | i5, 16 GB | RESERVADO
+NB-002 - Notebook Dell | Notebook | i5, 16 GB | EMPRESTADO
+PJ-001 - Projetor Epson | Projetor | HDMI | DISPONIVEL
+CM-001 - Camera Canon | Camera | Lente 18-45 mm | DISPONIVEL
+MC-001 - Microfone Rode | Microfone | Sem fio | DISPONIVEL
+Patrimonio do equipamento: Solicitacao 3 registrada! Aguardando analise.
+
+=== MENU DO SOLICITANTE ===
+1 - Consultar equipamentos
+2 - Solicitar emprestimo
+3 - Cancelar solicitacao
+4 - Meus emprestimos
+0 - Voltar
+Escolha uma opcao: 
+=== CAMPUSLAB ===
+Digite a matricula (0 para sair): Bem-vindo, Marta Ribeiro (F001) - Responsavel pelo laboratorio
+
+=== MENU DO RESPONSAVEL ===
+1 - Consultar equipamentos
+2 - Analisar solicitacoes
+3 - Registrar devolucao
+4 - Cadastrar equipamento
+5 - Enviar para manutencao
+6 - Retornar da manutencao
+7 - Ver todas as movimentacoes
+0 - Voltar
+Escolha uma opcao: 2 - Notebook Dell (NB-001) | Joao Pedro | AGUARDANDO_ANALISE | Pedido: 2026-12-17
+3 - Projetor Epson (PJ-001) | Joao Pedro | AGUARDANDO_ANALISE | Pedido: 2026-12-17
+Numero da solicitacao: 1 - Autorizar e registrar retirada
+2 - Rejeitar
+Escolha uma opcao: Emprestimo nao encontrado!
+
+=== MENU DO RESPONSAVEL ===
+1 - Consultar equipamentos
+2 - Analisar solicitacoes
+3 - Registrar devolucao
+4 - Cadastrar equipamento
+5 - Enviar para manutencao
+6 - Retornar da manutencao
+7 - Ver todas as movimentacoes
+0 - Voltar
+Escolha uma opcao: 2 - Notebook Dell (NB-001) | Joao Pedro | AGUARDANDO_ANALISE | Pedido: 2026-12-17
+3 - Projetor Epson (PJ-001) | Joao Pedro | AGUARDANDO_ANALISE | Pedido: 2026-12-17
+Numero da solicitacao: 1 - Autorizar e registrar retirada
+2 - Rejeitar
+Escolha uma opcao: Retirada registrada! Prazo de 7 dias.
+
+=== MENU DO RESPONSAVEL ===
+1 - Consultar equipamentos
+2 - Analisar solicitacoes
+3 - Registrar devolucao
+4 - Cadastrar equipamento
+5 - Enviar para manutencao
+6 - Retornar da manutencao
+7 - Ver todas as movimentacoes
+0 - Voltar
+Escolha uma opcao: 3 - Projetor Epson (PJ-001) | Joao Pedro | AGUARDANDO_ANALISE | Pedido: 2026-12-17
+Numero da solicitacao: 1 - Autorizar e registrar retirada
+2 - Rejeitar
+Escolha uma opcao: A solicitacao nao esta aguardando analise!
+
+=== MENU DO RESPONSAVEL ===
+1 - Consultar equipamentos
+2 - Analisar solicitacoes
+3 - Registrar devolucao
+4 - Cadastrar equipamento
+5 - Enviar para manutencao
+6 - Retornar da manutencao
+7 - Ver todas as movimentacoes
+0 - Voltar
+Escolha uma opcao: 3 - Projetor Epson (PJ-001) | Joao Pedro | AGUARDANDO_ANALISE | Pedido: 2026-12-17
+Numero da solicitacao: 1 - Autorizar e registrar retirada
+2 - Rejeitar
+Escolha uma opcao: Solicitacao rejeitada!
+
+=== MENU DO RESPONSAVEL ===
+1 - Consultar equipamentos
+2 - Analisar solicitacoes
+3 - Registrar devolucao
+4 - Cadastrar equipamento
+5 - Enviar para manutencao
+6 - Retornar da manutencao
+7 - Ver todas as movimentacoes
+0 - Voltar
+Escolha uma opcao: 
+=== CAMPUSLAB ===
+Digite a matricula (0 para sair): Encerrando o CampusLab...
